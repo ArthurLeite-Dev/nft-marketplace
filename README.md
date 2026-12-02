@@ -108,10 +108,5 @@ npm run lighthouse            # com o preview na porta 4176
 - **Eventos duplicados/antigos:** `?scenario=duplicate-events`.
 - **Rede:** `slow`, `out-of-order`, `offline`, `server-error`, `flaky`.
 
-## Documentação
 
-- `ARCHITECTURE.md` — arquitetura, sessão, carrinho, cache, reconciliação REST × Socket.IO, decisões de UX, limitações e desvios.
-- `docs/contratos-api.md` — contratos REST e eventos Socket.IO.
-- `CURADORIA_TECNICA.md`, `MATRIZ_CONFORMIDADE.md`, `ARQUIVOS_REMOVIDOS.md`, `PENDENCIAS_FINAIS.md` — resultado da auditoria.
-- `DESAFIO.md` — enunciado oficial (arquivo local, ignorado pelo Git).
 
