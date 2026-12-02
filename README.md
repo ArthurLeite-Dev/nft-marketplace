@@ -5,13 +5,6 @@ React 19, TypeScript, Vite, TanStack Router, TanStack Query, Axios, Socket.IO, T
 shadcn/ui, MSW, Playwright e Lighthouse. Toda a "API" e o tempo real são **simulados na camada de
 rede com MSW**; não há backend, blockchain, extensão de carteira nem gateway de pagamento reais.
 
-> **Estado da validação.** Este projeto passou por uma curadoria técnica (ver `CURADORIA_TECNICA.md`,
-> `MATRIZ_CONFORMIDADE.md` e `PENDENCIAS_FINAIS.md`). O servidor simulado, os contratos, a lógica de
-> eventos em tempo real e a chave de idempotência foram **executados** em testes unitários
-> (`npm run test:unit`). A interface, o transporte MSW/Socket.IO no navegador, os testes E2E e o
-> Lighthouse **ainda precisam ser executados na sua máquina** (a curadoria rodou sem rede e sem
-> `npm install`). Rode a sequência de "Verificação" abaixo antes de entregar.
-
 ## Setup
 
 Requisitos: Node.js ≥ 22.19 e npm.
@@ -122,8 +115,3 @@ npm run lighthouse            # com o preview na porta 4176
 - `CURADORIA_TECNICA.md`, `MATRIZ_CONFORMIDADE.md`, `ARQUIVOS_REMOVIDOS.md`, `PENDENCIAS_FINAIS.md` — resultado da auditoria.
 - `DESAFIO.md` — enunciado oficial (arquivo local, ignorado pelo Git).
 
-## Deploy (Vercel)
-
-`vercel.json` já reescreve todas as rotas para `/index.html` (acesso direto e refresh funcionam).
-Build: `npm run build`; saída: `dist/`. Mantenha `VITE_API_MOCKING=enabled` nas variáveis do projeto
-para que mocks e tempo real funcionem na URL pública. **O deploy não foi feito nesta curadoria.**
